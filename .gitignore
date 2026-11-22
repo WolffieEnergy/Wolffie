@@ -1,6 +1,8 @@
 # Dependencies and build output
 node_modules/
 dist/
+logs/
+data/
 
 # Secrets: never in git (examples are fine)
 .env
@@ -9,11 +11,11 @@ dist/
 !env.example
 
 # Runtime data and logs
-data/
+
 *.db
 *.db-shm
 *.db-wal
-logs/
+
 *.log
 
 # Editor and OS clutter

@@ -518,7 +518,7 @@ import { useToastStore }    from '@/stores/toast';
 import { useLocale }        from '@/composables/useLocale';
 import apiClient            from '@/services/api';
 import StrategyChart        from '@/components/control/StrategyChart.vue';
-import UniversalField       from '@/components/settings/UniversalField.vue';
+import UniversalField       from '@/components/settings/Universalfield.vue';
 import AppDrawer            from '@/components/common/AppDrawer.vue';
 import AppModal             from '@/components/common/AppModal.vue';
 
