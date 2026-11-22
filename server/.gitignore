@@ -35,5 +35,3 @@ coverage/
 # Temp
 tmp/
 temp/
-server/tests/results/ 
-manifest.lock.json

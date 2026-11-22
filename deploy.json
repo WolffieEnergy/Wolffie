@@ -1,0 +1,18 @@
+{
+  "manifestVersion": 1,
+  "description": "Wolffie home energy app: LAN and VPN only",
+  "type": "node-vue",
+  "access": "lan",
+  "domain": "app.wolffieenergy.nl",
+  "wsPath": "/ws/power-data",
+  "serverDir": "server",
+  "frontendDir": "my-app",
+  "env": {
+    "DB_PATH": "{dataDir}/wolffie.db",
+    "CORS_ORIGIN": "https://{domain}",
+    "FRONTEND_URL": "https://{domain}",
+    "SESSION_SECRET": "",
+    "AUTH0_DOMAIN": "",
+    "AUTH0_AUDIENCE": ""
+  }
+}
