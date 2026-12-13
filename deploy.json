@@ -1,5 +1,6 @@
 {
   "manifestVersion": 1,
+  "group": "Wolffie",
   "description": "Wolffie home energy app: LAN and VPN only",
   "type": "node-vue",
   "access": "lan",
